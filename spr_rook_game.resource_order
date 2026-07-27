@@ -1,0 +1,11 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_spr_rook1","order":1,"path":"objects/obj_spr_rook1/obj_spr_rook1.yy",},
+    {"name":"obj_spr_rook2","order":2,"path":"objects/obj_spr_rook2/obj_spr_rook2.yy",},
+    {"name":"obj_spr_rook3","order":3,"path":"objects/obj_spr_rook3/obj_spr_rook3.yy",},
+    {"name":"spr_b","order":1,"path":"sprites/spr_b/spr_b.yy",},
+    {"name":"spr_d","order":2,"path":"sprites/spr_d/spr_d.yy",},
+    {"name":"spr_rook_mid","order":4,"path":"sprites/spr_rook_mid/spr_rook_mid.yy",},
+  ],
+}
